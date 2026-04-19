@@ -1,7 +1,7 @@
 [project]
-name = "vision-1"
+name = "hand-tracking"
 version = "0.1.0"
-description = "Add your description here"
+description = "A hand tracking application using MediaPipe and OpenCV."
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
